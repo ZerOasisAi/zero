@@ -1,0 +1,1 @@
+Complete Capacitor config for iOS + Android wrapper.

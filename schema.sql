@@ -1,0 +1,1 @@
+-- Full D1 schema for users, conversations, messages, waitlist
