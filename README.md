@@ -1,2 +1,5 @@
-# zero
-ZERO — the standalone answer engine · zeroasis.ai
+# ZERO — the standalone answer engine
+
+**zeroasis.ai**
+
+Complete project pushed from manuscript.
