@@ -1,0 +1,25 @@
+{
+  "name": "zeroasis",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ZERO — standalone AI answer engine. Web platform + edge API + mobile app. zeroasis.ai",
+  "scripts": {
+    "install:web": "cd web && npm install",
+    "build": "cd web && npm install && npm run build",
+    "dev:web": "cd web && npm run dev",
+    "dev:api": "wrangler pages dev web/dist --compatibility-date=2025-01-01",
+    "dev": "npm run build && wrangler pages dev web/dist --compatibility-date=2025-01-01",
+    "typecheck": "cd web && npm run typecheck",
+    "deploy": "npm run build && wrangler pages deploy web/dist --project-name=zero",
+    "cf:kv": "wrangler kv namespace create RATE_LIMIT",
+    "cf:d1": "wrangler d1 create zero",
+    "cf:migrate": "wrangler d1 execute zero --file=./schema.sql --remote",
+    "cap:sync": "cd mobile && npm install && npx cap sync",
+    "cap:ios": "cd mobile && npx cap open ios",
+    "cap:android": "cd mobile && npx cap open android"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "wrangler": "^3.99.0"
+  }
+}
